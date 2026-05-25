@@ -1,0 +1,43 @@
+# Virtual Environment
+venv/
+
+# Environment Variables (contains API keys)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Uploaded resume files (may contain personal data)
+uploads/*
+!uploads/.gitkeep
+
+# Uploaded files in extension
+extension/uploads/
+
+# Test files
+test_*.txt
+test_*.pdf
+test_*.docx
+test_api.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
+
+# Logs
+*.log
